@@ -1,0 +1,1347 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <base target="_self" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bruna Monfredini Fotografia | Portfolio Profissional</title>
+    <meta
+      name="description"
+      content="Portfolio profissional de fotografia artística, retratos, paisagens e eventos. Capturando momentos únicos com sensibilidade e técnica."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1a1a1a",
+              secondary: "#8B5FBF",
+              accent: "#F6AD55",
+              "light-gray": "#f8f9fa",
+              "dark-gray": "#2d3748",
+            },
+            fontFamily: {
+              serif: ["Playfair Display", "serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+            animation: {
+              "fade-in": "fadeIn 0.8s ease-in-out",
+              "slide-up": "slideUp 0.5s ease-out",
+              "zoom-in": "zoomIn 0.3s ease-out",
+            },
+            keyframes: {
+              fadeIn: {
+                "0%": { opacity: "0" },
+                "100%": { opacity: "1" },
+              },
+              slideUp: {
+                "0%": { transform: "translateY(20px)", opacity: "0" },
+                "100%": { transform: "translateY(0)", opacity: "1" },
+              },
+              zoomIn: {
+                "0%": { transform: "scale(0.95)", opacity: "0" },
+                "100%": { transform: "scale(1)", opacity: "1" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .hero-gradient {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)),
+          url("https://picsum.photos/1600/900?random=1");
+        background-size: cover;
+        background-position: center;
+      }
+      .image-hover {
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+      .image-hover:hover {
+        transform: translateY(-5px);
+        box-shadow:
+          0 20px 25px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+      .filter-btn {
+        transition: all 0.2s ease;
+      }
+      .filter-btn.active {
+        background-color: #8b5fbf;
+        color: white;
+      }
+      .lightbox-overlay {
+        background-color: rgba(0, 0, 0, 0.9);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-white font-sans text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <nav class="container mx-auto px-4">
+        <div class="flex justify-between items-center py-4">
+          <div class="flex items-center">
+            <div
+              class="w-10 h-10 bg-black rounded-full flex items-center justify-center mr-3"
+            >
+              <i class="fas fa-camera text-white"></i>
+            </div>
+            <h1 class="text-2xl font-serif font-bold text-primary">
+              Bruna<span class="text-secondary">Monfredini</span>
+            </h1>
+          </div>
+
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#inicio"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Início</a
+            >
+            <a
+              href="#portfolio"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Portfolio</a
+            >
+            <a
+              href="#sobre"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Sobre</a
+            >
+            <a
+              href="#servicos"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Serviços</a
+            >
+            <a
+              href="#contato"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Contato</a
+            >
+          </div>
+
+          <button id="mobileMenuButton" class="md:hidden text-gray-700">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden py-4 border-t">
+          <div class="flex flex-col space-y-4">
+            <a
+              href="#inicio"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Início</a
+            >
+            <a
+              href="#portfolio"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Portfolio</a
+            >
+            <a
+              href="#sobre"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Sobre</a
+            >
+            <a
+              href="#servicos"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Serviços</a
+            >
+            <a
+              href="#contato"
+              class="text-gray-700 hover:text-secondary font-medium transition-colors"
+              >Contato</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="inicio"
+      class="hero-gradient text-white min-h-[90vh] flex items-center"
+    >
+      <div class="container mx-auto px-4 py-16">
+        <div class="max-w-3xl mx-auto text-center animate-fade-in">
+          <h2 class="text-4xl md:text-6xl font-serif font-bold mb-6">
+            Capturando <span class="text-accent">Emoções</span> em Cada Click
+          </h2>
+          <p class="text-xl mb-8 opacity-90">
+            Fotografia artística que conta histórias através de imagens.
+            Especializado em retratos, paisagens e eventos.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="#portfolio"
+              class="bg-secondary text-white px-8 py-3 rounded-full font-semibold hover:bg-purple-700 transition-all duration-300 transform hover:-translate-y-1 inline-block text-center"
+            >
+              Ver Portfolio <i class="ml-2 fas fa-images"></i>
+            </a>
+            <a
+              href="#contato"
+              class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-primary transition-all duration-300 inline-block text-center"
+            >
+              Entre em Contato <i class="ml-2 fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-light-gray">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-serif font-bold text-primary mb-4">
+            Meu Portfolio
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Uma seleção dos meus trabalhos mais recentes em diferentes
+            categorias fotográficas.
+          </p>
+        </div>
+
+        <!-- Filtros -->
+        <div class="flex flex-wrap justify-center gap-2 mb-8">
+          <button
+            class="filter-btn active px-4 py-2 rounded-full bg-secondary text-white"
+            data-filter="all"
+          >
+            Todos
+          </button>
+          <button
+            class="filter-btn px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300"
+            data-filter="retratos"
+          >
+            Retratos
+          </button>
+          <button
+            class="filter-btn px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300"
+            data-filter="paisagens"
+          >
+            Paisagens
+          </button>
+          <button
+            class="filter-btn px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300"
+            data-filter="eventos"
+          >
+            Eventos
+          </button>
+          <button
+            class="filter-btn px-4 py-2 rounded-full bg-gray-200 hover:bg-gray-300"
+            data-filter="artistico"
+          >
+            Artístico
+          </button>
+        </div>
+
+        <!-- Galeria de Fotos -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Foto 1 -->
+          <div
+            class="portfolio-item retratos image-hover rounded-xl overflow-hidden cursor-pointer"
+            data-index="0"
+          >
+            <div class="relative overflow-hidden">
+              <img
+                src="https://picsum.photos/600/400?random=2"
+                alt="Retrato feminino em preto e branco"
+                class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+              >
+                <div class="text-white text-center p-4">
+                  <h3 class="font-serif text-xl font-bold mb-2">
+                    Retrato em P&B
+                  </h3>
+                  <p class="text-sm">Expressão emocional profunda</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 2 -->
+          <div
+            class="portfolio-item paisagens image-hover rounded-xl overflow-hidden cursor-pointer"
+            data-index="1"
+          >
+            <div class="relative overflow-hidden">
+              <img
+                src="https://picsum.photos/600/400?random=3"
+                alt="Paisagem de montanha ao amanhecer"
+                class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+              >
+                <div class="text-white text-center p-4">
+                  <h3 class="font-serif text-xl font-bold mb-2">
+                    Amanhecer nas Montanhas
+                  </h3>
+                  <p class="text-sm">Natureza em sua forma mais pura</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 3 -->
+          <div
+            class="portfolio-item eventos image-hover rounded-xl overflow-hidden cursor-pointer"
+            data-index="2"
+          >
+            <div class="relative overflow-hidden">
+              <img
+                src="https://picsum.photos/600/400?random=4"
+                alt="Casamento em jardim florido"
+                class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+              >
+                <div class="text-white text-center p-4">
+                  <h3 class="font-serif text-xl font-bold mb-2">
+                    Momento Especial
+                  </h3>
+                  <p class="text-sm">Cerimônia de casamento</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 4 -->
+          <div
+            class="portfolio-item artistico image-hover rounded-xl overflow-hidden cursor-pointer"
+            data-index="3"
+          >
+            <div class="relative overflow-hidden">
+              <img
+                src="https://picsum.photos/600/400?random=5"
+                alt="Composição artística abstrata"
+                class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+              >
+                <div class="text-white text-center p-4">
+                  <h3 class="font-serif text-xl font-bold mb-2">
+                    Abstração Urbana
+                  </h3>
+                  <p class="text-sm">Explorando formas e cores</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 5 -->
+          <div
+            class="portfolio-item retratos image-hover rounded-xl overflow-hidden cursor-pointer"
+            data-index="4"
+          >
+            <div class="relative overflow-hidden">
+              <img
+                src="https://picsum.photos/600/400?random=6"
+                alt="Retrato masculino em estúdio"
+                class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+              >
+                <div class="text-white text-center p-4">
+                  <h3 class="font-serif text-xl font-bold mb-2">
+                    Retrato Corporativo
+                  </h3>
+                  <p class="text-sm">Elegância profissional</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 6 -->
+          <div
+            class="portfolio-item paisagens image-hover rounded-xl overflow-hidden cursor-pointer"
+            data-index="5"
+          >
+            <div class="relative overflow-hidden">
+              <img
+                src="https://picsum.photos/600/400?random=7"
+                alt="Praia deserta ao entardecer"
+                class="w-full h-64 object-cover transition-transform duration-500 hover:scale-110"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+              >
+                <div class="text-white text-center p-4">
+                  <h3 class="font-serif text-xl font-bold mb-2">
+                    Serenidade Oceânica
+                  </h3>
+                  <p class="text-sm">Paz e tranquilidade</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <a
+            href="#contato"
+            class="inline-block bg-primary text-white px-8 py-3 rounded-full font-semibold hover:bg-black transition-all duration-300"
+          >
+            Solicitar Orçamento <i class="ml-2 fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Mim Section -->
+    <section id="sobre" class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <img
+              src="https://picsum.photos/600/700?random=8"
+              alt="Lucas Silva - Fotógrafo profissional"
+              class="rounded-xl shadow-lg w-full h-auto"
+              loading="lazy"
+            />
+          </div>
+
+          <div>
+            <h2 class="text-3xl font-serif font-bold text-primary mb-6">
+              Sobre Mim
+            </h2>
+            <p class="text-gray-600 mb-6">
+              Sou Bruna Monfredini, fotógrafo profissional com mais de 10 anos
+              de experiência capturando momentos únicos e transformando em
+              memórias eternas.
+            </p>
+
+            <p class="text-gray-600 mb-6">
+              Minha jornada começou com uma câmera analógica herdada do meu avô,
+              e desde então transformei minha paixão em profissão. Acredito que
+              cada imagem conta uma história e meu objetivo é revelar a beleza
+              autêntica em cada cenário.
+            </p>
+
+            <div class="space-y-4 mb-8">
+              <div class="flex items-start">
+                <div
+                  class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center mr-4 mt-1"
+                >
+                  <i class="fas fa-camera text-white"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-lg text-primary mb-1">
+                    Especializações
+                  </h4>
+                  <p class="text-gray-600">
+                    Retratos artísticos, fotografia de eventos, paisagens
+                    naturais e urbanas, fotografia corporativa.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div
+                  class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center mr-4 mt-1"
+                >
+                  <i class="fas fa-award text-white"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-lg text-primary mb-1">
+                    Prêmios e Reconhecimentos
+                  </h4>
+                  <p class="text-gray-600">
+                    Vencedor do Prêmio Nacional de Fotografia 2020, exposições
+                    em galerias internacionais, publicações em revistas
+                    especializadas.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div
+                  class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center mr-4 mt-1"
+                >
+                  <i class="fas fa-heart text-white"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-lg text-primary mb-1">
+                    Filosofia
+                  </h4>
+                  <p class="text-gray-600">
+                    Busco capturar não apenas imagens, mas emoções, histórias e
+                    a essência de cada momento.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="#contato"
+              class="inline-block bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-black transition-colors"
+            >
+              Vamos Conversar <i class="ml-2 fas fa-comments"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-16 bg-light-gray">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-serif font-bold text-primary mb-4">
+            Serviços Fotográficos
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Ofereço uma variedade de serviços para atender diferentes
+            necessidades e ocasiões.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Serviço 1 -->
+          <div
+            class="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-secondary rounded-full flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-user-friends text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-serif font-semibold text-primary mb-3">
+              Retratos Profissionais
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Sessões individuais, familiares ou corporativas com iluminação
+              profissional e direção para resultados naturais e autênticos.
+            </p>
+            <ul class="space-y-2 mb-6">
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Sessão em estúdio ou locação</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Direção de poses e expressões</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Entrega de 30-50 fotos editadas</span>
+              </li>
+            </ul>
+            <div class="text-2xl font-bold text-primary">
+              A partir de R$ 800
+            </div>
+          </div>
+
+          <!-- Serviço 2 -->
+          <div
+            class="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-secondary rounded-full flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-ring text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-serif font-semibold text-primary mb-3">
+              Eventos e Casamentos
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Cobertura completa do seu evento especial, capturando cada momento
+              emocionante com sensibilidade e atenção aos detalhes.
+            </p>
+            <ul class="space-y-2 mb-6">
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Pré-evento, cerimônia e recepção</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Fotografia documental e artística</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Álbum físico e digital incluso</span>
+              </li>
+            </ul>
+            <div class="text-2xl font-bold text-primary">
+              A partir de R$ 2.500
+            </div>
+          </div>
+
+          <!-- Serviço 3 -->
+          <div
+            class="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-secondary rounded-full flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-mountain text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-serif font-semibold text-primary mb-3">
+              Paisagens e Natureza
+            </h3>
+            <p class="text-gray-600 mb-4">
+              Expedições fotográficas para capturar a beleza da natureza em
+              diferentes estações e condições de luz.
+            </p>
+            <ul class="space-y-2 mb-6">
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Sessões ao amanhecer e entardecer</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Fotografia de longa exposição</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-secondary mr-2"></i>
+                <span>Edição artística profissional</span>
+              </li>
+            </ul>
+            <div class="text-2xl font-bold text-primary">
+              A partir de R$ 600
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <p class="text-gray-600 mb-6">
+            Todos os pacotes incluem edição profissional, entrega digital em
+            alta resolução e direitos de uso pessoal.
+          </p>
+          <a
+            href="#contato"
+            class="inline-block bg-secondary text-white px-8 py-3 rounded-full font-semibold hover:bg-purple-700 transition-colors"
+          >
+            Solicitar Orçamento Personalizado
+            <i class="ml-2 fas fa-paper-plane"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-serif font-bold text-primary mb-4">
+            O Que Dizem Meus Clientes
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Feedback de pessoas que confiaram no meu trabalho para momentos
+            especiais.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Depoimento 1 -->
+          <div class="bg-light-gray rounded-xl p-6">
+            <div class="flex items-center mb-4">
+              <img
+                src="https://picsum.photos/100?random=9"
+                alt="Maria Santos"
+                class="w-12 h-12 rounded-full object-cover mr-4"
+              />
+              <div>
+                <h4 class="font-semibold text-primary">Maria Santos</h4>
+                <div class="flex text-accent">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 italic">
+              "As fotos do meu casamento ficaram incríveis! Bruna capturou cada
+              momento especial com tanta sensibilidade. Recomendo muito!"
+            </p>
+          </div>
+
+          <!-- Depoimento 2 -->
+          <div class="bg-light-gray rounded-xl p-6">
+            <div class="flex items-center mb-4">
+              <img
+                src="https://picsum.photos/100?random=10"
+                alt="João Pereira"
+                class="w-12 h-12 rounded-full object-cover mr-4"
+              />
+              <div>
+                <h4 class="font-semibold text-primary">João Pereira</h4>
+                <div class="flex text-accent">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 italic">
+              "Contratei para fotos corporativas e fiquei impressionado com a
+              qualidade. As fotos transmitem exatamente a imagem que queria para
+              minha empresa."
+            </p>
+          </div>
+
+          <!-- Depoimento 3 -->
+          <div class="bg-light-gray rounded-xl p-6">
+            <div class="flex items-center mb-4">
+              <img
+                src="https://picsum.photos/100?random=11"
+                alt="Ana Costa"
+                class="w-12 h-12 rounded-full object-cover mr-4"
+              />
+              <div>
+                <h4 class="font-semibold text-primary">Ana Costa</h4>
+                <div class="flex text-accent">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 italic">
+              "Fiz uma sessão de retratos familiares e adorei o resultado! Bruna
+              tem um olhar único e conseguiu capturar a essência da nossa
+              família."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="py-16 bg-primary text-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-serif font-bold mb-4">
+            Vamos Trabalhar Juntos?
+          </h2>
+          <p class="text-gray-300 max-w-2xl mx-auto">
+            Entre em contato para discutir seu projeto, tirar dúvidas ou
+            solicitar um orçamento personalizado.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div>
+            <h3 class="text-2xl font-serif font-bold mb-6">
+              Informações de Contato
+            </h3>
+
+            <div class="space-y-6 mb-8">
+              <div class="flex items-start">
+                <div
+                  class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mr-4"
+                >
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-lg mb-1">Estúdio</h4>
+                  <p class="text-gray-300">
+                    Rua Professor José Coelho, 456<br />Ribeirão Preto - SP,
+                    01234-567
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div
+                  class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mr-4"
+                >
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-lg mb-1">Telefone</h4>
+                  <p class="text-gray-300">(16) 99770-7546<br /></p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div
+                  class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mr-4"
+                >
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-lg mb-1">E-mail</h4>
+                  <p class="text-gray-300">brunamonfredini17@gmail.com<br /></p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div
+                  class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mr-4"
+                >
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-lg mb-1">
+                    Horário de Atendimento
+                  </h4>
+                  <p class="text-gray-300">
+                    Segunda a Sexta: 9h às 18h<br />Sábado: 9h às 13h (com
+                    agendamento)
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="font-semibold text-lg mb-4">Redes Sociais</h4>
+              <div class="flex space-x-4">
+                <a
+                  href="https://www.instagram.com/a.l.fotosbruna/"
+                  class="w-10 h-10 bg-white text-primary rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors"
+                >
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a
+                  href="https://www.facebook.com/Brunamstudiofotografico"
+                  class="w-10 h-10 bg-white text-primary rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-2xl font-serif font-bold mb-6">
+              Envie uma Mensagem
+            </h3>
+
+            <form id="contactForm" class="space-y-4">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-gray-300 mb-2" for="nome"
+                    >Nome *</label
+                  >
+                  <input
+                    type="text"
+                    id="nome"
+                    class="w-full px-4 py-3 rounded-lg bg-dark-gray border border-gray-700 text-white focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-all"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label class="block text-gray-300 mb-2" for="email"
+                    >E-mail *</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    class="w-full px-4 py-3 rounded-lg bg-dark-gray border border-gray-700 text-white focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-all"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-gray-300 mb-2" for="telefone"
+                  >Telefone</label
+                >
+                <input
+                  type="tel"
+                  id="telefone"
+                  class="w-full px-4 py-3 rounded-lg bg-dark-gray border border-gray-700 text-white focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-all"
+                />
+              </div>
+
+              <div>
+                <label class="block text-gray-300 mb-2" for="servico"
+                  >Tipo de Serviço</label
+                >
+                <select
+                  id="servico"
+                  class="w-full px-4 py-3 rounded-lg bg-dark-gray border border-gray-700 text-white focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-all"
+                >
+                  <option value="">Selecione um serviço</option>
+                  <option value="retratos">Retratos Profissionais</option>
+                  <option value="eventos">Eventos e Casamentos</option>
+                  <option value="paisagens">Paisagens e Natureza</option>
+                  <option value="corporativo">Fotografia Corporativa</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-gray-300 mb-2" for="mensagem"
+                  >Mensagem *</label
+                >
+                <textarea
+                  id="mensagem"
+                  rows="5"
+                  class="w-full px-4 py-3 rounded-lg bg-dark-gray border border-gray-700 text-white focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-all"
+                  required
+                ></textarea>
+              </div>
+
+              <button
+                type="button"
+                onclick="submitContactForm()"
+                class="w-full bg-secondary text-white py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold"
+              >
+                Enviar Mensagem <i class="ml-2 fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-gray text-white py-8">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-6 md:mb-0">
+            <div class="flex items-center">
+              <div
+                class="w-8 h-8 bg-secondary rounded-full flex items-center justify-center mr-3"
+              >
+                <i class="fas fa-camera"></i>
+              </div>
+              <h3 class="text-xl font-serif font-bold">
+                Bruna<span class="text-accent">Monfredini</span>
+              </h3>
+            </div>
+            <p class="text-gray-400 mt-2">
+              Fotografia Artística & Profissional
+            </p>
+          </div>
+
+          <div class="text-center md:text-right">
+            <p class="text-gray-400">
+              © 2026 Bruna Monfredini Fotografia. Todos os direitos reservados.
+            </p>
+            <p class="text-gray-400 mt-2">
+              Desenvolvido com paixão por contar histórias através da luz.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div
+      id="lightboxModal"
+      class="fixed inset-0 bg-black bg-opacity-90 z-50 hidden items-center justify-center p-4"
+    >
+      <div class="relative max-w-4xl w-full max-h-[90vh] animate-zoom-in">
+        <button
+          id="closeLightbox"
+          class="absolute top-4 right-4 text-white text-3xl z-10 hover:text-gray-300 transition-colors"
+        >
+          <i class="fas fa-times"></i>
+        </button>
+        <button
+          id="prevBtn"
+          class="absolute left-4 top-1/2 transform -translate-y-1/2 text-white text-3xl z-10 hover:text-gray-300 transition-colors"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button
+          id="nextBtn"
+          class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white text-3xl z-10 hover:text-gray-300 transition-colors"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <div class="flex flex-col items-center">
+          <img
+            id="lightboxImage"
+            src=""
+            alt=""
+            class="max-w-full max-h-[70vh] object-contain rounded-lg"
+          />
+          <div
+            id="lightboxCaption"
+            class="text-white text-center mt-4 text-lg"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Confirmação de Contato -->
+    <div
+      id="contactModal"
+      class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden"
+    >
+      <div class="bg-white rounded-xl p-8 max-w-md mx-4 animate-slide-up">
+        <div class="text-center">
+          <div
+            class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <i class="fas fa-check text-green-600 text-3xl"></i>
+          </div>
+          <h3 class="text-2xl font-serif font-bold text-primary mb-2">
+            Mensagem Enviada!
+          </h3>
+          <p class="text-gray-600 mb-6">
+            Obrigado pelo seu contato. Responderei em até 48 horas.
+          </p>
+          <button
+            onclick="closeContactModal()"
+            class="w-full bg-primary text-white py-3 rounded-lg hover:bg-black transition-colors font-semibold"
+          >
+            Fechar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Dados do portfolio
+      const portfolioItems = [
+        {
+          id: 1,
+          category: "retratos",
+          title: "Retrato em P&B",
+          description: "Expressão emocional profunda",
+          image: "https://picsum.photos/600/400?random=2",
+          alt: "Retrato feminino em preto e branco",
+        },
+        {
+          id: 2,
+          category: "paisagens",
+          title: "Amanhecer nas Montanhas",
+          description: "Natureza em sua forma mais pura",
+          image: "https://picsum.photos/600/400?random=3",
+          alt: "Paisagem de montanha ao amanhecer",
+        },
+        {
+          id: 3,
+          category: "eventos",
+          title: "Momento Especial",
+          description: "Cerimônia de casamento",
+          image: "https://picsum.photos/600/400?random=4",
+          alt: "Casamento em jardim florido",
+        },
+        {
+          id: 4,
+          category: "artistico",
+          title: "Abstração Urbana",
+          description: "Explorando formas e cores",
+          image: "https://picsum.photos/600/400?random=5",
+          alt: "Composição artística abstrata",
+        },
+        {
+          id: 5,
+          category: "retratos",
+          title: "Retrato Corporativo",
+          description: "Elegância profissional",
+          image: "https://picsum.photos/600/400?random=6",
+          alt: "Retrato masculino em estúdio",
+        },
+        {
+          id: 6,
+          category: "paisagens",
+          title: "Serenidade Oceânica",
+          description: "Paz e tranquilidade",
+          image: "https://picsum.photos/600/400?random=7",
+          alt: "Praia deserta ao entardecer",
+        },
+      ];
+
+      // Dados dos serviços
+      const services = [
+        {
+          id: 1,
+          title: "Retratos Profissionais",
+          description:
+            "Sessões individuais, familiares ou corporativas com iluminação profissional e direção para resultados naturais e autênticos.",
+          price: "A partir de R$ 800",
+          icon: "fa-user-friends",
+          features: [
+            "Sessão em estúdio ou locação",
+            "Direção de poses e expressões",
+            "Entrega de 30-50 fotos editadas",
+          ],
+        },
+        {
+          id: 2,
+          title: "Eventos e Casamentos",
+          description:
+            "Cobertura completa do seu evento especial, capturando cada momento emocionante com sensibilidade e atenção aos detalhes.",
+          price: "A partir de R$ 2.500",
+          icon: "fa-ring",
+          features: [
+            "Pré-evento, cerimônia e recepção",
+            "Fotografia documental e artística",
+            "Álbum físico e digital incluso",
+          ],
+        },
+        {
+          id: 3,
+          title: "Paisagens e Natureza",
+          description:
+            "Expedições fotográficas para capturar a beleza da natureza em diferentes estações e condições de luz.",
+          price: "A partir de R$ 600",
+          icon: "fa-mountain",
+          features: [
+            "Sessões ao amanhecer e entardecer",
+            "Fotografia de longa exposição",
+            "Edição artística profissional",
+          ],
+        },
+      ];
+
+      // Dados dos depoimentos
+      const testimonials = [
+        {
+          id: 1,
+          name: "Maria Santos",
+          image: "https://picsum.photos/100?random=9",
+          alt: "Maria Santos",
+          rating: 5,
+          text: '"As fotos do meu casamento ficaram incríveis! Lucas capturou cada momento especial com tanta sensibilidade. Recomendo muito!"',
+        },
+        {
+          id: 2,
+          name: "João Pereira",
+          image: "https://picsum.photos/100?random=10",
+          alt: "João Pereira",
+          rating: 5,
+          text: '"Contratei para fotos corporativas e fiquei impressionado com a qualidade. As fotos transmitem exatamente a imagem que queria para minha empresa."',
+        },
+        {
+          id: 3,
+          name: "Ana Costa",
+          image: "https://picsum.photos/100?random=11",
+          alt: "Ana Costa",
+          rating: 5,
+          text: '"Fiz uma sessão de retratos familiares e adorei o resultado! Lucas tem um olhar único e conseguiu capturar a essência da nossa família."',
+        },
+      ];
+
+      // Elementos DOM
+      const mobileMenuButton = document.getElementById("mobileMenuButton");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const portfolioItemsElements =
+        document.querySelectorAll(".portfolio-item");
+      const lightboxModal = document.getElementById("lightboxModal");
+      const lightboxImage = document.getElementById("lightboxImage");
+      const lightboxCaption = document.getElementById("lightboxCaption");
+      const closeLightbox = document.getElementById("closeLightbox");
+      const prevBtn = document.getElementById("prevBtn");
+      const nextBtn = document.getElementById("nextBtn");
+      const contactModal = document.getElementById("contactModal");
+      let currentImageIndex = 0;
+
+      // Mobile menu toggle
+      mobileMenuButton.addEventListener("click", function () {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Fechar menu mobile ao clicar em um link
+      document.querySelectorAll("#mobileMenu a").forEach((link) => {
+        link.addEventListener("click", function () {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+
+      // Filtro do portfolio
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", function () {
+          const filter = this.getAttribute("data-filter");
+
+          // Atualizar botões ativos
+          filterButtons.forEach((btn) => {
+            btn.classList.remove("active", "bg-secondary", "text-white");
+            btn.classList.add("bg-gray-200", "hover:bg-gray-300");
+          });
+
+          this.classList.add("active", "bg-secondary", "text-white");
+          this.classList.remove("bg-gray-200", "hover:bg-gray-300");
+
+          // Filtrar itens
+          portfolioItemsElements.forEach((item) => {
+            if (filter === "all" || item.classList.contains(filter)) {
+              item.style.display = "block";
+              setTimeout(() => {
+                item.style.opacity = "1";
+                item.style.transform = "scale(1)";
+              }, 10);
+            } else {
+              item.style.opacity = "0";
+              item.style.transform = "scale(0.8)";
+              setTimeout(() => {
+                item.style.display = "none";
+              }, 300);
+            }
+          });
+        });
+      });
+
+      // Lightbox
+      portfolioItemsElements.forEach((item, index) => {
+        item.addEventListener("click", function () {
+          const itemData = portfolioItems[index];
+          currentImageIndex = index;
+
+          lightboxImage.src = itemData.image;
+          lightboxImage.alt = itemData.alt;
+          lightboxCaption.innerHTML = `<strong>${itemData.title}</strong> - ${itemData.description}`;
+
+          lightboxModal.classList.remove("hidden");
+          document.body.style.overflow = "hidden";
+        });
+      });
+
+      // Fechar lightbox
+      closeLightbox.addEventListener("click", function () {
+        lightboxModal.classList.add("hidden");
+        document.body.style.overflow = "auto";
+      });
+
+      // Lightbox overlay click
+      lightboxModal.addEventListener("click", function (e) {
+        if (e.target === lightboxModal) {
+          lightboxModal.classList.add("hidden");
+          document.body.style.overflow = "auto";
+        }
+      });
+
+      // Navegação do lightbox
+      prevBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        currentImageIndex =
+          (currentImageIndex - 1 + portfolioItems.length) %
+          portfolioItems.length;
+        updateLightbox();
+      });
+
+      nextBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        currentImageIndex = (currentImageIndex + 1) % portfolioItems.length;
+        updateLightbox();
+      });
+
+      // Atualizar lightbox
+      function updateLightbox() {
+        const itemData = portfolioItems[currentImageIndex];
+        lightboxImage.src = itemData.image;
+        lightboxImage.alt = itemData.alt;
+        lightboxCaption.innerHTML = `<strong>${itemData.title}</strong> - ${itemData.description}`;
+      }
+
+      // Navegação do lightbox com teclado
+      document.addEventListener("keydown", function (e) {
+        if (!lightboxModal.classList.contains("hidden")) {
+          if (e.key === "Escape") {
+            lightboxModal.classList.add("hidden");
+            document.body.style.overflow = "auto";
+          } else if (e.key === "ArrowLeft") {
+            currentImageIndex =
+              (currentImageIndex - 1 + portfolioItems.length) %
+              portfolioItems.length;
+            updateLightbox();
+          } else if (e.key === "ArrowRight") {
+            currentImageIndex = (currentImageIndex + 1) % portfolioItems.length;
+            updateLightbox();
+          }
+        }
+      });
+
+      // Formulário de contato
+      function submitContactForm() {
+        const nome = document.getElementById("nome").value;
+        const email = document.getElementById("email").value;
+        const mensagem = document.getElementById("mensagem").value;
+
+        if (!nome || !email || !mensagem) {
+          alert("Por favor, preencha todos os campos obrigatórios.");
+          return;
+        }
+
+        // Simular envio do formulário
+        contactModal.classList.remove("hidden");
+
+        // Limpar formulário
+        document.getElementById("contactForm").reset();
+      }
+
+      // Fechar modal de contato
+      function closeContactModal() {
+        contactModal.classList.add("hidden");
+      }
+
+      // Smooth scroll para links internos
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("href");
+          if (targetId === "#") return;
+
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            targetElement.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Prevenir comportamento padrão de todos os links
+      document.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", function (e) {
+          if (
+            this.getAttribute("href") &&
+            this.getAttribute("href").startsWith("#")
+          ) {
+            e.preventDefault();
+          }
+        });
+      });
+
+      // Animações ao rolar
+      function checkScroll() {
+        const elements = document.querySelectorAll(
+          ".portfolio-item, .image-hover",
+        );
+
+        elements.forEach((element) => {
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 150;
+
+          if (elementTop < window.innerHeight - elementVisible) {
+            element.classList.add("animate-fade-in");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", checkScroll);
+      checkScroll(); // Verificar na carga inicial
+    </script>
+  </body>
+</html>
